@@ -4,6 +4,8 @@ Notable project changes are recorded here. Versions follow [Semantic Versioning]
 
 ## [Unreleased]
 
+## [0.1.4] - 2026-12-11
+
 ### Security
 
 - Update serde_json to 1.0.157, resolving RUSTSEC-2026-0649 and RUSTSEC-2026-0650.
@@ -58,7 +60,9 @@ There are no changes to registry discovery, backup compatibility, fix values, re
 - Embedded application icon and Windows Common Controls manifest.
 - Portable Windows x64 release packaging and checksums.
 
-[Unreleased]: https://github.com/shoon/audio-fade-fixer/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/shoon/audio-fade-fixer/compare/v0.1.4...HEAD
+[0.1.4]: https://github.com/shoon/audio-fade-fixer/compare/v0.1.3...v0.1.4
+[0.1.3]: https://github.com/shoon/audio-fade-fixer/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/shoon/audio-fade-fixer/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/shoon/audio-fade-fixer/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/shoon/audio-fade-fixer/releases/tag/v0.1.0
