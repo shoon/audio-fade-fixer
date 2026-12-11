@@ -4,6 +4,10 @@ Notable project changes are recorded here. Versions follow [Semantic Versioning]
 
 ## [Unreleased]
 
+### Security
+
+- Update serde_json to 1.0.157, resolving RUSTSEC-2026-0649 and RUSTSEC-2026-0650.
+
 ### Changed
 
 - The release workflow can now be started manually from `main` with a version input. It creates the release tag on the exact commit it built.
